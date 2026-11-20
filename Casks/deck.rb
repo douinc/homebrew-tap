@@ -1,6 +1,6 @@
 cask "deck" do
-  version "1.13"
-  sha256 "7222355e13d2311f4c892d595053581cb60c6d5a46c6d25ef9cdd292733bbf11"
+  version "2.0.0"
+  sha256 "08f9c790eecb32212f9f946314475798430f7fa17cd955ff0d84abc0ef7ff8c6"
 
   url "https://github.com/douinc/deck/releases/download/v#{version}/Deck-#{version}.dmg"
   name "Deck"
